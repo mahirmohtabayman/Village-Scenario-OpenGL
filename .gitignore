@@ -1,0 +1,13 @@
+# Code::Blocks build files
+bin/
+obj/
+doxygen/
+*.o
+*.exe
+*.layout
+*.depend
+*.cbTemp
+
+# OS
+.DS_Store
+Thumbs.db
