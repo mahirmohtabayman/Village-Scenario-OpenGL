@@ -85,6 +85,7 @@ Download the GLUT files (`glut.h`, `glut32.lib`, `glut32.dll`), for example from
 
 ### Step 3: Download this project
 Click the green **Code** button at the top of this page, then **Download ZIP**, and unzip it.
+Then unzip **`sounds.zip`** in the same folder, so the 4 `.wav` files (`pakhi.wav`, `nodi.wav`, `rat.wav`, `bristi.wav`) sit next to `main.cpp`. The sounds were made smaller (mono, 8-bit) so they fit on GitHub.
 Or, with Git:
 ```bash
 git clone https://github.com/<your-username>/Village-Scenario-OpenGL.git
@@ -115,7 +116,7 @@ If you skip this step, the animation still runs, just with no sound.
 | `undefined reference to glutInit...` | Go to **Project → Build options → Linker settings** and add `glut32`, `opengl32`, `glu32`. |
 | `undefined reference to PlaySound` | In the same Linker settings, add `winmm`. |
 | `glut32.dll was not found` when running | Copy `glut32.dll` into the `SysWOW64` (or `System32`) folder, or next to the `.exe` in `bin\Debug\`. |
-| No sound | Check the paths in Step 4 and that the `.wav` files are in that folder. |
+| No sound | Unzip `sounds.zip` (Step 3) and check the paths in Step 4. |
 
 ---
 
@@ -125,10 +126,7 @@ If you skip this step, the animation still runs, just with no sound.
 Village-Scenario-OpenGL/
 ├── main.cpp               # full source code
 ├── Graphics_Project.cbp   # Code::Blocks project file
-├── pakhi.wav              # dawn: birds
-├── nodi.wav               # day: river
-├── rat.wav                # night sounds
-├── bristi.wav             # rain
+├── sounds.zip             # pakhi.wav, nodi.wav, rat.wav, bristi.wav
 ├── screenshots/           # images and demo GIF used in this README
 └── README.md
 ```
