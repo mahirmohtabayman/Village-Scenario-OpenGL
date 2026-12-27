@@ -20,7 +20,7 @@
 
 ## 📖 About
 
-This is our group project for the **Computer Graphics** course at **AIUB (Fall 2026-27)**.
+This is my project for the **Computer Graphics** course at **AIUB (Fall 2026-27)**.
 
 The scene is a riverside village with hills, fields, houses, palm trees, a shop, a Ferris wheel, a windmill and boats on the river. The time of day changes by itself, and the sky, the light, the water reflection and the sound change with it. You can start rain with the mouse and change the speed with the keyboard.
 
@@ -92,7 +92,7 @@ git clone https://github.com/<your-username>/Village-Scenario-OpenGL.git
 ```
 
 ### Step 4: Fix the sound paths
-In `main.cpp`, find the `sound()` function. It has 4 `PlaySound(...)` lines with full paths from our computer, like this:
+In `main.cpp`, find the `sound()` function. It has 4 `PlaySound(...)` lines with full paths from my computer, like this:
 ```cpp
 PlaySound("D:\\AIUB\\FALL 26-27\\COMPUTER GRAPHICS\\project\\Graphics_Project\\bristi.wav", ...);
 ```
@@ -133,15 +133,11 @@ Village-Scenario-OpenGL/
 
 ---
 
-## 👥 Team Members
+## 👤 Author
 
-| Member | Contribution |
-|---|---|
-| **Mahir Mohtab Ayman** | Sun rise/set transition, sky colours, hills, dirt road, houses, sound, keyboard and mouse controls |
-| **Md Zahidul Islam** | Global variables, animation update, stars, moon, scene switching (Dawn → Day → Night) and `main()` |
-| **Pallobi Roy** | White clouds, rain clouds, lightning, birds, raindrops |
-| **Shohanul Islam Shapath** | Fields, trees, palm trees, Ferris wheel, fence, haystacks, bushes, windmill |
-| **Yasir Zaman Tasfin** | Shop, river, river waves, water reflection, ghat, boats, people |
+**Mahir Mohtab Ayman**
+Solo project for the Computer Graphics course, AIUB (Fall 2026-27).
+The whole scene, the animations, the sound and the controls were designed and coded by me.
 
 ---
 

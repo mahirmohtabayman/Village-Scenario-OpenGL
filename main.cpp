@@ -2,8 +2,6 @@
 #include <GL/glut.h>
 #include <math.h>
 
-// ======================= Md Zahidul Islam =======================
-
 int night = 0;
 int bhor = 1;
 int rain = 0;
@@ -196,10 +194,6 @@ void update(int value) {
         }
     }
 
-
-
-
-    // ======================= Mahir Mohtab Ayman =======================
     // bhor e surjer alo
     if (bhor == 1 && surjer_alo < 1.0f)
         surjer_alo += 1.0f / ((bhor_sec - 1) * 20);
@@ -328,10 +322,6 @@ void drawGram() {
         }
         glDisable(GL_LIGHTING);
 
-
-
-
-        // ======================= Pallobi Roy =======================
         // Shada megh
         if (rain == 0) {
             glColor3f(1.0f, 1.0f, 1.0f);
@@ -722,10 +712,6 @@ void drawGram() {
         }
     }
 
-
-
-
-    // ======================= Md Zahidul Islam =======================
     else {
         // Tara
         if (rain == 0) {
@@ -1134,10 +1120,6 @@ void drawGram() {
         glDisable(GL_LIGHTING);
     }
 
-
-
-
-    // ======================= Pallobi Roy =======================
     // ---------------- Bristir boro megh ----------------
     if (rain == 1) {
         if (night == 0) glColor3f(0.41f, 0.43f, 0.47f);
@@ -1435,10 +1417,6 @@ void drawGram() {
         }
     }
 
-
-
-
-    // ======================= Mahir Mohtab Ayman =======================
     // ---------------- Shobcheye dure halka pahar ----------------
     if (night == 0) glColor3f(0.47f, 0.69f, 0.59f);
     else            glColor3f(0.11f, 0.19f, 0.18f);
@@ -1471,10 +1449,6 @@ void drawGram() {
         glVertex2f(0.725f, 0.56f);
     glEnd();
 
-
-
-
-    // ======================= Pallobi Roy =======================
     // ---------------- Akashe pakhi ----------------
     if (night == 0 && rain == 0) {
         glColor3f(0.16f, 0.16f, 0.16f);
@@ -1522,10 +1496,6 @@ void drawGram() {
         glPopMatrix();
     }
 
-
-
-
-    // ======================= Shohanul Islam Shapath =======================
     // ---------------- Sobuj math ----------------
     if (night == 0) glColor3f(0.42f, 0.75f, 0.29f);
     else            glColor3f(0.15f, 0.27f, 0.12f);
@@ -1764,10 +1734,6 @@ void drawGram() {
     glEnd();
     glPopMatrix();
 
-
-
-
-    // ======================= Mahir Mohtab Ayman =======================
     // ---------------- Mati-r rasta ----------------
     if (night == 0) glColor3f(0.79f, 0.64f, 0.42f);
     else            glColor3f(0.35f, 0.29f, 0.2f);
@@ -1836,10 +1802,6 @@ void drawGram() {
         glVertex2f(0.13f, -0.112f);
     glEnd();
 
-
-
-
-    // ======================= Shohanul Islam Shapath =======================
     // ---------------- Nagor dola ----------------
     glColor3f(0.33f, 0.33f, 0.33f);
     glBegin(GL_QUADS);
@@ -2097,10 +2059,6 @@ void drawGram() {
     glEnd();
     glPopMatrix();
 
-
-
-
-    // ======================= Mahir Mohtab Ayman =======================
     // ---------------- Durer chhoto ghor ----------------
     if (night == 0) glColor3f(0.91f, 0.78f, 0.61f);
     else            glColor3f(0.63f, 0.54f, 0.42f);
@@ -2209,10 +2167,6 @@ void drawGram() {
     glEnd();
     glDisable(GL_LIGHTING);
 
-
-
-
-    // ======================= Shohanul Islam Shapath =======================
     // ---------------- Boro ghorer shamne bash er bera ----------------
     if (night == 0) glColor3f(0.67f, 0.49f, 0.27f);
     else            glColor3f(0.29f, 0.22f, 0.13f);
@@ -2532,10 +2486,6 @@ void drawGram() {
     }
     glEnd();
 
-
-
-
-    // ======================= Yasir Zaman Tasfin =======================
     // ---------------- Dokan ----------------
     if (night == 0) glColor3f(0.91f, 0.84f, 0.69f);
     else            glColor3f(0.43f, 0.38f, 0.31f);
@@ -3465,10 +3415,6 @@ void drawGram() {
         glEnd();
     }
 
-
-
-
-    // ======================= Pallobi Roy =======================
     // ---------------- Bristi ----------------
     if (rain == 1) {
         if (night == 0) glColor3f(0.86f, 0.9f, 1.0f);
@@ -3496,10 +3442,6 @@ void drawGram() {
     glFlush();
 }
 
-
-
-
-// ======================= Mahir Mohtab Ayman =======================
 // ======================= Sound =======================
 void sound()
 {
@@ -3562,11 +3504,6 @@ void handleMouse(int button, int state, int x, int y) {
     glutPostRedisplay();
 }
 
-
-
-
-
-// ======================= Md Zahidul Islam =======================
 // ======================= 3 ta Scene =======================
 void display();
 void display3();
